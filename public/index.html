@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Agents Data Processor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Leads Genrator</h1>
+        <p>Paste google map data to process and display in a lead sheet format with identifying problems and giving call scripts</p>
+        
+        <div class="input-section">
+            <textarea id="businessInput" placeholder="Paste real estate agents data here:
+TANZ AGA Properties	Property management company · Office A-04, 9th Floor	043595200		Yes
+Investor Friendly Homes
+Visit Site	Real estate agent · Golden Mile 1, Building 2	044223500		Yes"></textarea>
+            <button id="generateBtn">Process Data</button>
+        </div>
+        
+        <div class="output-section">
+            <h2>Processed Data</h2>
+            <div id="outputTable"></div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Dev By Inside Compilers</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
